@@ -8,3 +8,6 @@ This Tag represents items in the background of the level that the Player should 
 * Walls
 * Locked Doors
 * Furniture
+
+## 2. Enemy
+This Tag represents the enemy in the dungeon. This character will move randomly until the player or the player's attack touches the enemy trigger. Once the trigger is called, the enemy starts following the player.
